@@ -1,0 +1,14 @@
+node_modules/
+dist/
+playwright-report/
+test-results/
+*.tsbuildinfo
+.env
+.env.*
+**.zip
+**.log
+/run-server/
+/.asset-cache/
+.wrangler/
+.dev.vars
+.dev.vars.*
